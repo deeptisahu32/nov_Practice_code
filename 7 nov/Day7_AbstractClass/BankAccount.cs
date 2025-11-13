@@ -1,0 +1,27 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Day6_AbstractClass
+{
+    public abstract class BankAccount
+    {
+        public string AccountNumber { get; set; }
+        public double Balance { get; set; }
+
+        public BankAccount(string accountNumber, double intialBalance)
+        {
+            AccountNumber = accountNumber;
+            Balance = intialBalance;
+        }
+        public abstract void CalculateInterest();
+
+        public void Deposit (double amount)
+        {
+            Balance += amount;
+            Console.WriteLine($" Deposit {amount }. New Balance is {Balance}");
+        }
+    }
+}
