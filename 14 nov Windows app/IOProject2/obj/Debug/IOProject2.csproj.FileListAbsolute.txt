@@ -1,0 +1,7 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\IOProject2\bin\Debug\IOProject2.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\IOProject2\bin\Debug\IOProject2.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\IOProject2\bin\Debug\IOProject2.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\IOProject2\obj\Debug\IOProject2.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\IOProject2\obj\Debug\IOProject2.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\IOProject2\obj\Debug\IOProject2.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\IOProject2\obj\Debug\IOProject2.pdb

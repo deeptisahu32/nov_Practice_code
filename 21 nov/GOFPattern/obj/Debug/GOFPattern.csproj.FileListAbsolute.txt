@@ -1,0 +1,8 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\21 nov\GOFPattern\bin\Debug\GOFPattern.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\21 nov\GOFPattern\bin\Debug\GOFPattern.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\21 nov\GOFPattern\bin\Debug\GOFPattern.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\21 nov\GOFPattern\obj\Debug\GOFPattern.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\21 nov\GOFPattern\obj\Debug\GOFPattern.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\21 nov\GOFPattern\obj\Debug\GOFPattern.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\21 nov\GOFPattern\obj\Debug\GOFPattern.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\21 nov\GOFPattern\obj\Debug\GOFPattern.exe.config

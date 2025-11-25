@@ -1,0 +1,9 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\19 nov\UsingTCP\remotelib1\bin\Debug\remotelib1.dll
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\19 nov\UsingTCP\remotelib1\bin\Debug\remotelib1.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\19 nov\UsingTCP\remotelib1\bin\Debug\RemoteTrn.dll
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\19 nov\UsingTCP\remotelib1\bin\Debug\RemoteTrn.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\19 nov\UsingTCP\remotelib1\obj\Debug\remotelib1.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\19 nov\UsingTCP\remotelib1\obj\Debug\remotelib1.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\19 nov\UsingTCP\remotelib1\obj\Debug\remotelib1.csproj.Up2Date
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\19 nov\UsingTCP\remotelib1\obj\Debug\remotelib1.dll
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\19 nov\UsingTCP\remotelib1\obj\Debug\remotelib1.pdb

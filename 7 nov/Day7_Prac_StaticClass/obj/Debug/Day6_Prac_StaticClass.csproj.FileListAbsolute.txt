@@ -1,0 +1,7 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_Prac_StaticClass\bin\Debug\Day6_Prac_StaticClass.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_Prac_StaticClass\bin\Debug\Day6_Prac_StaticClass.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_Prac_StaticClass\bin\Debug\Day6_Prac_StaticClass.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_Prac_StaticClass\obj\Debug\Day6_Prac_StaticClass.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_Prac_StaticClass\obj\Debug\Day6_Prac_StaticClass.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_Prac_StaticClass\obj\Debug\Day6_Prac_StaticClass.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_Prac_StaticClass\obj\Debug\Day6_Prac_StaticClass.pdb

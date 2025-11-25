@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\Day10_Collection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5278033F-D19E-47AE-80CF-9916F0090970}|Day10_Collection.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\documents\\training session practice .netc#\\training_session_2\\day10_collection\\arraylistwithcomplextype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5278033F-D19E-47AE-80CF-9916F0090970}|Day10_Collection.csproj|solutionrelative:arraylistwithcomplextype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5278033F-D19E-47AE-80CF-9916F0090970}|Day10_Collection.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\documents\\training session practice .netc#\\training_session_2\\day10_collection\\hashtablecode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5278033F-D19E-47AE-80CF-9916F0090970}|Day10_Collection.csproj|solutionrelative:hashtablecode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5278033F-D19E-47AE-80CF-9916F0090970}|Day10_Collection.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\documents\\training session practice .netc#\\training_session_2\\day10_collection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5278033F-D19E-47AE-80CF-9916F0090970}|Day10_Collection.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArrayListWithComplexType.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\Day10_Collection\\ArrayListWithComplexType.cs",
+              "RelativeDocumentMoniker": "ArrayListWithComplexType.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\Day10_Collection\\ArrayListWithComplexType.cs",
+              "RelativeToolTip": "ArrayListWithComplexType.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswJEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:21:15.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HashTableCode.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\Day10_Collection\\HashTableCode.cs",
+              "RelativeDocumentMoniker": "HashTableCode.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\Day10_Collection\\HashTableCode.cs",
+              "RelativeToolTip": "HashTableCode.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAADIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:48:10.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\Day10_Collection\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\Day10_Collection\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAQwJ0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:53:17.169Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

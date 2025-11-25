@@ -1,0 +1,7 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_AbstractClass\bin\Debug\Day6_AbstractClass.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_AbstractClass\bin\Debug\Day6_AbstractClass.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_AbstractClass\bin\Debug\Day6_AbstractClass.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_AbstractClass\obj\Debug\Day6_AbstractClass.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_AbstractClass\obj\Debug\Day6_AbstractClass.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_AbstractClass\obj\Debug\Day6_AbstractClass.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day6_AbstractClass\obj\Debug\Day6_AbstractClass.pdb

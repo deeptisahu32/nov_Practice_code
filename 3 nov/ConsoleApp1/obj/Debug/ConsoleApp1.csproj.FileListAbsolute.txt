@@ -1,0 +1,8 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\ConsoleApp1\obj\Debug\ConsoleApp1.exe.config

@@ -1,0 +1,12 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\obj\Debug\LoginFrom.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.MainForm.resources
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\obj\Debug\LoginFrom.csproj.GenerateResource.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\obj\Debug\LoginFrom.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources

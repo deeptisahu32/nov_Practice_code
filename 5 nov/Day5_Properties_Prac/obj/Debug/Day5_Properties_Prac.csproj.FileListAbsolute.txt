@@ -1,0 +1,16 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day5_Properties_Prac\bin\Debug\Day5_Properties_Prac.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day5_Properties_Prac\bin\Debug\Day5_Properties_Prac.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day5_Properties_Prac\bin\Debug\Day5_Properties_Prac.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day5_Properties_Prac\obj\Debug\Day5_Properties_Prac.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day5_Properties_Prac\obj\Debug\Day5_Properties_Prac.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day5_Properties_Prac\obj\Debug\Day5_Properties_Prac.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day5_Properties_Prac\obj\Debug\Day5_Properties_Prac.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day5_Properties_Prac\obj\Debug\Day5_Properties_Prac.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\nov\5 nov\practice\Day5_Properties_Prac\bin\Debug\Day5_Properties_Prac.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\nov\5 nov\practice\Day5_Properties_Prac\bin\Debug\Day5_Properties_Prac.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\nov\5 nov\practice\Day5_Properties_Prac\bin\Debug\Day5_Properties_Prac.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\nov\5 nov\practice\Day5_Properties_Prac\obj\Debug\Day5_Properties_Prac.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\nov\5 nov\practice\Day5_Properties_Prac\obj\Debug\Day5_Properties_Prac.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\nov\5 nov\practice\Day5_Properties_Prac\obj\Debug\Day5_Properties_Prac.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\nov\5 nov\practice\Day5_Properties_Prac\obj\Debug\Day5_Properties_Prac.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\nov\5 nov\practice\Day5_Properties_Prac\obj\Debug\Day5_Properties_Prac.pdb

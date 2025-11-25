@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\19 nov\\UsingTCP\\remotelib1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6D64157-BFCC-4C4B-91ED-A3E4C0A2741D}|..\\ServerApp\\ServerApp.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\19 nov\\usingtcp\\serverapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3025443-E6CA-4CA2-B227-F3AD24C155B9}|..\\ClientApp\\ClientApp.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\19 nov\\usingtcp\\clientapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57112E86-3407-43DB-8564-8FA7A404EDE1}|..\\RemoteTrn\\RemoteTrn.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\19 nov\\usingtcp\\remotetrn\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77E195B6-EAFF-498A-9902-0084DF59CBC0}|remotelib1.csproj|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\19 nov\\UsingTCP\\remotelib1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77E195B6-EAFF-498A-9902-0084DF59CBC0}|remotelib1.csproj|solutionrelative:class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\19 nov\\UsingTCP\\ServerApp\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ServerApp\\Program.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\19 nov\\UsingTCP\\ServerApp\\Program.cs",
+              "RelativeToolTip": "..\\ServerApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:44:15.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\19 nov\\UsingTCP\\ClientApp\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ClientApp\\Program.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\19 nov\\UsingTCP\\ClientApp\\Program.cs",
+              "RelativeToolTip": "..\\ClientApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:41:50.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\19 nov\\UsingTCP\\RemoteTrn\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\RemoteTrn\\Class1.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\19 nov\\UsingTCP\\RemoteTrn\\Class1.cs",
+              "RelativeToolTip": "..\\RemoteTrn\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:41:08.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\19 nov\\UsingTCP\\remotelib1\\Class1.cs",
+              "RelativeDocumentMoniker": "Class1.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\19 nov\\UsingTCP\\remotelib1\\Class1.cs",
+              "RelativeToolTip": "Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:39:37.002Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

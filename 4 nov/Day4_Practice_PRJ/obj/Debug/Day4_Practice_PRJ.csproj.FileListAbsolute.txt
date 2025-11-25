@@ -1,0 +1,8 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day4_Practice_PRJ\bin\Debug\Day4_Practice_PRJ.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day4_Practice_PRJ\bin\Debug\Day4_Practice_PRJ.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day4_Practice_PRJ\bin\Debug\Day4_Practice_PRJ.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day4_Practice_PRJ\obj\Debug\Day4_Practice_PRJ.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day4_Practice_PRJ\obj\Debug\Day4_Practice_PRJ.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day4_Practice_PRJ\obj\Debug\Day4_Practice_PRJ.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day4_Practice_PRJ\obj\Debug\Day4_Practice_PRJ.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Day4_Practice_PRJ\obj\Debug\Day4_Practice_PRJ.exe.config

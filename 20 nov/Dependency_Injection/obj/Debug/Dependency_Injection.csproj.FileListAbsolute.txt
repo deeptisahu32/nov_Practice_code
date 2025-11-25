@@ -1,0 +1,7 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\20 nov\Dependency_Injection\bin\Debug\Dependency_Injection.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\20 nov\Dependency_Injection\bin\Debug\Dependency_Injection.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\20 nov\Dependency_Injection\bin\Debug\Dependency_Injection.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\20 nov\Dependency_Injection\obj\Debug\Dependency_Injection.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\20 nov\Dependency_Injection\obj\Debug\Dependency_Injection.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\20 nov\Dependency_Injection\obj\Debug\Dependency_Injection.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\20 nov\Dependency_Injection\obj\Debug\Dependency_Injection.pdb

@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\31 oct assignment\\Assignmnetques3\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\31 oct assignment\\assignmnetques4\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\31 oct assignment\\assignmentques 5\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D56CBDD8-C1D3-4DB6-BCD6-F0B2CFFA68FB}|ConsoleApp1.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\documents\\training session practice .netc#\\training_session_2\\consoleapp1\\second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D56CBDD8-C1D3-4DB6-BCD6-F0B2CFFA68FB}|ConsoleApp1.csproj|solutionrelative:second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D56CBDD8-C1D3-4DB6-BCD6-F0B2CFFA68FB}|ConsoleApp1.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\documents\\training session practice .netc#\\training_session_2\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D56CBDD8-C1D3-4DB6-BCD6-F0B2CFFA68FB}|ConsoleApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D56CBDD8-C1D3-4DB6-BCD6-F0B2CFFA68FB}|ConsoleApp1.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\documents\\training session practice .netc#\\training_session_2\\consoleapp1\\firstpr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D56CBDD8-C1D3-4DB6-BCD6-F0B2CFFA68FB}|ConsoleApp1.csproj|solutionrelative:firstpr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\31 oct assignment\\Assignmnetques3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\31 oct assignment\\Assignmnetques3\\Program.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\31 oct assignment\\Assignmnetques3\\Program.cs",
+              "RelativeToolTip": "..\\31 oct assignment\\Assignmnetques3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:49:42.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\31 oct assignment\\assignmnetques4\\Program.cs",
+              "RelativeDocumentMoniker": "..\\31 oct assignment\\assignmnetques4\\Program.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\31 oct assignment\\assignmnetques4\\Program.cs",
+              "RelativeToolTip": "..\\31 oct assignment\\assignmnetques4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:48:52.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\31 oct assignment\\assignmentques 5\\Program.cs",
+              "RelativeDocumentMoniker": "..\\31 oct assignment\\assignmentques 5\\Program.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\31 oct assignment\\assignmentques 5\\Program.cs",
+              "RelativeToolTip": "..\\31 oct assignment\\assignmentques 5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:47:00.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "second.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\ConsoleApp1\\second.cs",
+              "RelativeDocumentMoniker": "second.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\ConsoleApp1\\second.cs",
+              "RelativeToolTip": "second.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:39:32.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "firstpr.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\ConsoleApp1\\firstpr.cs",
+              "RelativeDocumentMoniker": "firstpr.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\ConsoleApp1\\firstpr.cs",
+              "RelativeToolTip": "firstpr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:36:03.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Documents\\Training session practice .netc#\\training_session_2\\ConsoleApp1\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:35:34.18Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
