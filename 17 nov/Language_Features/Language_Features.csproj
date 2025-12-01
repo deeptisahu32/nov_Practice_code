@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>Language_Features.Collection_intializer</StartupObject>
+    <StartupObject>Language_Features.null_conditional</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -47,14 +47,20 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Automatic_Property.cs" />
+    <Compile Include="Auto_Property.cs" />
     <Compile Include="Collection_intializer.cs" />
+    <Compile Include="Dictionary_Intializer.cs" />
+    <Compile Include="ExceptionwithAwaitFinally.cs" />
     <Compile Include="Extension_method.cs" />
     <Compile Include="Global_Namespace_Qualifier.cs" />
     <Compile Include="Inline_Warning.cs" />
     <Compile Include="mypartialclass1.cs" />
     <Compile Include="mypartialclass2.cs" />
+    <Compile Include="NameOfExpression.cs" />
+    <Compile Include="null-conditional.cs" />
     <Compile Include="Nullable_type.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="StaticFeatures.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />

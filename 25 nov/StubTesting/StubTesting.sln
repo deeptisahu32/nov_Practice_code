@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36616.10 d17.14
+VisualStudioVersion = 17.14.36616.10
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StubTesting", "StubTesting.csproj", "{2621FDC9-6400-4F26-8ECA-0BBA0362BA08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UsingFakeTesting", "..\UsingFakeTesting\UsingFakeTesting.csproj", "{62B3FD61-2E6D-47F3-A711-A7FFEA25416B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UsingMOQ", "..\UsingMOQ\UsingMOQ.csproj", "{36DB36E1-F2FA-4EC6-BBEE-3921FA37EA6F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +19,14 @@ Global
 		{2621FDC9-6400-4F26-8ECA-0BBA0362BA08}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2621FDC9-6400-4F26-8ECA-0BBA0362BA08}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2621FDC9-6400-4F26-8ECA-0BBA0362BA08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62B3FD61-2E6D-47F3-A711-A7FFEA25416B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62B3FD61-2E6D-47F3-A711-A7FFEA25416B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62B3FD61-2E6D-47F3-A711-A7FFEA25416B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62B3FD61-2E6D-47F3-A711-A7FFEA25416B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36DB36E1-F2FA-4EC6-BBEE-3921FA37EA6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36DB36E1-F2FA-4EC6-BBEE-3921FA37EA6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36DB36E1-F2FA-4EC6-BBEE-3921FA37EA6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36DB36E1-F2FA-4EC6-BBEE-3921FA37EA6F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

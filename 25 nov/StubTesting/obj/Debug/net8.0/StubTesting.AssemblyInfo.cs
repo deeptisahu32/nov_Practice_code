@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StubTesting")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ed7392311c238950081157f3b9255a19354304d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f8b5013076c11397f1db313abcd2908f7384e9fa")]
 [assembly: System.Reflection.AssemblyProductAttribute("StubTesting")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StubTesting")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

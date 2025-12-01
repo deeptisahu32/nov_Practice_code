@@ -3,38 +3,62 @@
   "WorkspaceRootPath": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\mypartialclass2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:mypartialclass2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\inline_warning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:inline_warning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\mypartialclass1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:mypartialclass1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\collection_intializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:collection_intializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\null-conditional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:null-conditional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Language_Features||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\automatic_property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\exceptionwithawaitfinally.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:exceptionwithawaitfinally.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\nameofexpression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:nameofexpression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\auto_property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:auto_property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\dictionary_intializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:dictionary_intializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\staticfeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:staticfeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\mypartialclass2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:mypartialclass2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\mypartialclass1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:mypartialclass1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\automatic_property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:automatic_property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\extension_method.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\collection_intializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:collection_intializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\inline_warning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:inline_warning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\extension_method.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:extension_method.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\global_namespace_qualifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\global_namespace_qualifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:global_namespace_qualifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\practice\\17 nov\\language_features\\nullable_type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\nullable_type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1472E2B1-C5FE-4DE8-8ABC-5B07959A5E00}|Language_Features.csproj|solutionrelative:nullable_type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -53,19 +77,96 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "mypartialclass2.cs",
-              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\mypartialclass2.cs",
-              "RelativeDocumentMoniker": "mypartialclass2.cs",
-              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\mypartialclass2.cs",
-              "RelativeToolTip": "mypartialclass2.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Title": "null-conditional.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\null-conditional.cs",
+              "RelativeDocumentMoniker": "null-conditional.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\null-conditional.cs*",
+              "RelativeToolTip": "null-conditional.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T17:28:27.924Z",
+              "WhenOpened": "2025-11-30T09:18:36.837Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "ExceptionwithAwaitFinally.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\ExceptionwithAwaitFinally.cs",
+              "RelativeDocumentMoniker": "ExceptionwithAwaitFinally.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\ExceptionwithAwaitFinally.cs*",
+              "RelativeToolTip": "ExceptionwithAwaitFinally.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T08:57:38.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dictionary_Intializer.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Dictionary_Intializer.cs",
+              "RelativeDocumentMoniker": "Dictionary_Intializer.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Dictionary_Intializer.cs",
+              "RelativeToolTip": "Dictionary_Intializer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAvwBcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T08:38:06.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Auto_Property.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Auto_Property.cs",
+              "RelativeDocumentMoniker": "Auto_Property.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Auto_Property.cs",
+              "RelativeToolTip": "Auto_Property.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:11:25.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Language_Features",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Language_Features.csproj",
+              "RelativeDocumentMoniker": "Language_Features.csproj",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Language_Features.csproj*",
+              "RelativeToolTip": "Language_Features.csproj*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-23T07:03:17.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NameOfExpression.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\NameOfExpression.cs",
+              "RelativeDocumentMoniker": "NameOfExpression.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\NameOfExpression.cs",
+              "RelativeToolTip": "NameOfExpression.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T08:49:13.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StaticFeatures.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\StaticFeatures.cs",
+              "RelativeDocumentMoniker": "StaticFeatures.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\StaticFeatures.cs",
+              "RelativeToolTip": "StaticFeatures.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T06:26:37.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "mypartialclass1.cs",
               "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\mypartialclass1.cs",
               "RelativeDocumentMoniker": "mypartialclass1.cs",
@@ -78,33 +179,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "Collection_intializer.cs",
               "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Collection_intializer.cs",
               "RelativeDocumentMoniker": "Collection_intializer.cs",
               "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Collection_intializer.cs",
               "RelativeToolTip": "Collection_intializer.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAA3wBgAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBgAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-23T16:48:52.614Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "Automatic_Property.cs",
               "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Automatic_Property.cs",
               "RelativeDocumentMoniker": "Automatic_Property.cs",
               "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Automatic_Property.cs",
               "RelativeToolTip": "Automatic_Property.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAUwA4AAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA0wA4AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-23T16:14:40.2Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
+              "Title": "mypartialclass2.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\mypartialclass2.cs",
+              "RelativeDocumentMoniker": "mypartialclass2.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\mypartialclass2.cs",
+              "RelativeToolTip": "mypartialclass2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:28:27.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "Inline_Warning.cs",
               "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Inline_Warning.cs",
               "RelativeDocumentMoniker": "Inline_Warning.cs",
@@ -112,24 +226,11 @@
               "RelativeToolTip": "Inline_Warning.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T08:34:04.657Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T08:34:04.657Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Language_Features",
-              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Language_Features.csproj",
-              "RelativeDocumentMoniker": "Language_Features.csproj",
-              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Language_Features.csproj",
-              "RelativeToolTip": "Language_Features.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-11-23T07:03:17.245Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "Global_Namespace_Qualifier.cs",
               "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Global_Namespace_Qualifier.cs",
               "RelativeDocumentMoniker": "Global_Namespace_Qualifier.cs",
@@ -137,12 +238,11 @@
               "RelativeToolTip": "Global_Namespace_Qualifier.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T06:52:25.368Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T06:52:25.368Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "Nullable_type.cs",
               "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Nullable_type.cs",
               "RelativeDocumentMoniker": "Nullable_type.cs",
@@ -150,12 +250,11 @@
               "RelativeToolTip": "Nullable_type.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAxwCMAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T06:44:49.224Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T06:44:49.224Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "Extension_method.cs",
               "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Practice\\17 nov\\Language_Features\\Extension_method.cs",
               "RelativeDocumentMoniker": "Extension_method.cs",
@@ -163,8 +262,7 @@
               "RelativeToolTip": "Extension_method.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAQwB4AAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T15:09:54.781Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T15:09:54.781Z"
             }
           ]
         }
